@@ -27,12 +27,10 @@ Each README lists what works, how it was tested, and what is still missing.
 
 ## Tools I use
 
-| | |
-|---|---|
-| **Backend** | Python, FastAPI, Java, Spring Boot, REST API design |
-| **Data** | PostgreSQL, pgvector, SQLAlchemy, Alembic, Redis |
-| **AI** | LLM APIs, embeddings, vector search, structured output validation |
-| **Async and delivery** | Celery, Docker Compose, pytest, Ruff, mypy |
+- **Backend:** Python, FastAPI, Java, Spring Boot, REST API design
+- **Data:** PostgreSQL, pgvector, SQLAlchemy, Alembic, Redis
+- **AI:** LLM APIs, embeddings, vector search, structured output validation
+- **Async and delivery:** Celery, Docker Compose, pytest, Ruff, mypy
 
 ## Experience
 
